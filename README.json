@@ -18,10 +18,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-23T14:34:27Z",
-                "open_issues": 177,
+                "open_issues": 181,
                 "owner": "brunopulis",
                 "repo": "awesome-a11y",
-                "stars": 2007,
+                "stars": 2009,
                 "topics": [
                   "a11y",
                   "accessibility",
@@ -47,7 +47,7 @@
                 "language": null,
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-15T19:08:07Z",
-                "open_issues": 12,
+                "open_issues": 14,
                 "owner": "aasavchauhan",
                 "repo": "awesome-design-tools",
                 "stars": 3,
@@ -125,7 +125,7 @@
                 "open_issues": 8,
                 "owner": "vostride",
                 "repo": "agent-qa",
-                "stars": 827,
+                "stars": 828,
                 "topics": [
                   "ai-agents",
                   "ai-testing",
@@ -153,6 +153,71 @@
             },
             {
               "node_type": "item",
+              "title": "docs-to-rag",
+              "description": "docs-to-rag Turn a documentation site into RAG-ready Markdown chunks: a polite crawler, a heading-aware chunker that never splits code blocks, and a Chroma loader. rag, llm, chunking, markdown, crawler, chroma, embeddings, python",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Turn a documentation site into RAG-ready Markdown chunks: a polite crawler, a heading-aware chunker that never splits code blocks, and a Chroma loader.",
+                "homepage": null,
+                "id": 1475295355,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-29T08:59:16Z",
+                "open_issues": 0,
+                "owner": "librevlad",
+                "repo": "docs-to-rag",
+                "stars": 1,
+                "topics": [
+                  "chromadb",
+                  "documentation",
+                  "embeddings",
+                  "llm",
+                  "markdown",
+                  "python",
+                  "rag",
+                  "web-crawler"
+                ]
+              },
+              "first_seen": "2026-11-30T02:15:44.987Z"
+            },
+            {
+              "node_type": "item",
+              "title": "EU & Nordic Open Data MCP",
+              "description": "EU & Nordic Open Data MCP Open-source MCP server giving AI agents read-only tools over official EU and Nordic open data: TED tenders, sanctions, VIES VAT, ECB FX and company registers. mcp server, model context protocol, open data, eu, ted, sanctions, vat, ecb, ai agents",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "10 official EU & Nordic open-data MCP servers & Apify Actors (TED Tenders, EU Sanctions, VIES VAT, ECB FX/Macro, ENISA EUVD, PRH Finnish Companies, Fingrid Grid, FMI Weather, Digitraffic Marine) with GDPR redaction.",
+                "homepage": null,
+                "id": 1435909769,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-11-29T18:14:47Z",
+                "open_issues": 0,
+                "owner": "itulo",
+                "repo": "eu-nordic-open-data-mcp",
+                "stars": 1,
+                "topics": [
+                  "apify",
+                  "ecb",
+                  "enisa",
+                  "european-union",
+                  "finland",
+                  "gemini-cli-extension",
+                  "mcp",
+                  "mcp-server",
+                  "model-context-protocol",
+                  "open-data",
+                  "sanctions-screening",
+                  "ted-tenders",
+                  "vies-vat"
+                ]
+              },
+              "first_seen": "2026-11-30T02:15:44.987Z"
+            },
+            {
+              "node_type": "item",
               "title": "Gemini CLI",
               "description": "Gemini CLI Open-source AI agent for the terminal. Free with a personal Google account: 60 requests per minute and 1,000 requests per day on Gemini models. ai, cli, terminal, coding agent",
               "children": [],
@@ -163,11 +228,11 @@
                 "id": 968197216,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T01:16:33Z",
-                "open_issues": 757,
+                "last_commit": "2026-11-30T01:14:00Z",
+                "open_issues": 774,
                 "owner": "google-gemini",
                 "repo": "gemini-cli",
-                "stars": 109319,
+                "stars": 109385,
                 "topics": [
                   "ai",
                   "ai-agents",
@@ -309,7 +374,7 @@
                 "open_issues": 11,
                 "owner": "zai-org",
                 "repo": "ZCode",
-                "stars": 8964,
+                "stars": 8979,
                 "topics": []
               },
               "first_seen": "2026-11-14T01:05:11.665Z"
@@ -382,7 +447,7 @@
                 "language": null,
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-15T19:08:07Z",
-                "open_issues": 12,
+                "open_issues": 14,
                 "owner": "aasavchauhan",
                 "repo": "awesome-design-tools",
                 "stars": 3,
@@ -433,7 +498,7 @@
                 "open_issues": 11,
                 "owner": "zai-org",
                 "repo": "ZCode",
-                "stars": 8964,
+                "stars": 8979,
                 "topics": []
               },
               "first_seen": "2026-11-14T01:05:11.665Z"
@@ -498,10 +563,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-11-24T10:14:02Z",
-                "open_issues": 190,
+                "open_issues": 192,
                 "owner": "MunGell",
                 "repo": "awesome-for-beginners",
-                "stars": 91877,
+                "stars": 91918,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -535,7 +600,7 @@
                 "open_issues": 58,
                 "owner": "PanXProject",
                 "repo": "awesome-certificates",
-                "stars": 6033,
+                "stars": 6035,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -567,7 +632,7 @@
                 "open_issues": 67,
                 "owner": "prakhar1989",
                 "repo": "awesome-courses",
-                "stars": 73238,
+                "stars": 73258,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -593,7 +658,7 @@
                 "open_issues": 4,
                 "owner": "Developer-Y",
                 "repo": "cs-video-courses",
-                "stars": 85085,
+                "stars": 85096,
                 "topics": [
                   "algorithms",
                   "bioinformatics",
@@ -669,11 +734,11 @@
                 "id": 1119622081,
                 "language": "Rust",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T19:59:27Z",
+                "last_commit": "2026-11-29T08:47:27Z",
                 "open_issues": 18,
                 "owner": "axpdev-lab",
                 "repo": "aeroftp",
-                "stars": 292,
+                "stars": 295,
                 "topics": [
                   "cloud-storage",
                   "cross-platform",
@@ -698,6 +763,71 @@
                 ]
               },
               "first_seen": "2026-08-28T04:55:40.576Z"
+            },
+            {
+              "node_type": "item",
+              "title": "docs-to-rag",
+              "description": "docs-to-rag Turn a documentation site into RAG-ready Markdown chunks: a polite crawler, a heading-aware chunker that never splits code blocks, and a Chroma loader. rag, llm, chunking, markdown, crawler, chroma, embeddings, python",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Turn a documentation site into RAG-ready Markdown chunks: a polite crawler, a heading-aware chunker that never splits code blocks, and a Chroma loader.",
+                "homepage": null,
+                "id": 1475295355,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-29T08:59:16Z",
+                "open_issues": 0,
+                "owner": "librevlad",
+                "repo": "docs-to-rag",
+                "stars": 1,
+                "topics": [
+                  "chromadb",
+                  "documentation",
+                  "embeddings",
+                  "llm",
+                  "markdown",
+                  "python",
+                  "rag",
+                  "web-crawler"
+                ]
+              },
+              "first_seen": "2026-11-30T02:15:44.987Z"
+            },
+            {
+              "node_type": "item",
+              "title": "EU & Nordic Open Data MCP",
+              "description": "EU & Nordic Open Data MCP Open-source MCP server giving AI agents read-only tools over official EU and Nordic open data: TED tenders, sanctions, VIES VAT, ECB FX and company registers. mcp server, model context protocol, open data, eu, ted, sanctions, vat, ecb, ai agents",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "10 official EU & Nordic open-data MCP servers & Apify Actors (TED Tenders, EU Sanctions, VIES VAT, ECB FX/Macro, ENISA EUVD, PRH Finnish Companies, Fingrid Grid, FMI Weather, Digitraffic Marine) with GDPR redaction.",
+                "homepage": null,
+                "id": 1435909769,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-11-29T18:14:47Z",
+                "open_issues": 0,
+                "owner": "itulo",
+                "repo": "eu-nordic-open-data-mcp",
+                "stars": 1,
+                "topics": [
+                  "apify",
+                  "ecb",
+                  "enisa",
+                  "european-union",
+                  "finland",
+                  "gemini-cli-extension",
+                  "mcp",
+                  "mcp-server",
+                  "model-context-protocol",
+                  "open-data",
+                  "sanctions-screening",
+                  "ted-tenders",
+                  "vies-vat"
+                ]
+              },
+              "first_seen": "2026-11-30T02:15:44.987Z"
             },
             {
               "node_type": "item",
@@ -887,7 +1017,7 @@
                 "open_issues": 11,
                 "owner": "zai-org",
                 "repo": "ZCode",
-                "stars": 8964,
+                "stars": 8979,
                 "topics": []
               },
               "first_seen": "2026-11-14T01:05:11.665Z"
@@ -915,7 +1045,7 @@
                 "open_issues": 58,
                 "owner": "PanXProject",
                 "repo": "awesome-certificates",
-                "stars": 6033,
+                "stars": 6035,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -947,7 +1077,7 @@
                 "open_issues": 67,
                 "owner": "prakhar1989",
                 "repo": "awesome-courses",
-                "stars": 73238,
+                "stars": 73258,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1040,7 +1170,7 @@
                 "open_issues": 4,
                 "owner": "Developer-Y",
                 "repo": "cs-video-courses",
-                "stars": 85085,
+                "stars": 85096,
                 "topics": [
                   "algorithms",
                   "bioinformatics",
@@ -1110,6 +1240,43 @@
           "children": [
             {
               "node_type": "item",
+              "title": "docs-to-rag",
+              "description": "docs-to-rag Turn a documentation site into RAG-ready Markdown chunks: a polite crawler, a heading-aware chunker that never splits code blocks, and a Chroma loader. rag, llm, chunking, markdown, crawler, chroma, embeddings, python",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Turn a documentation site into RAG-ready Markdown chunks: a polite crawler, a heading-aware chunker that never splits code blocks, and a Chroma loader.",
+                "homepage": null,
+                "id": 1475295355,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-29T08:59:16Z",
+                "open_issues": 0,
+                "owner": "librevlad",
+                "repo": "docs-to-rag",
+                "stars": 1,
+                "topics": [
+                  "chromadb",
+                  "documentation",
+                  "embeddings",
+                  "llm",
+                  "markdown",
+                  "python",
+                  "rag",
+                  "web-crawler"
+                ]
+              },
+              "first_seen": "2026-11-30T02:15:44.987Z"
+            }
+          ],
+          "description": "⬆ Back to Index",
+          "node_type": "group",
+          "title": "Scraping"
+        },
+        {
+          "children": [
+            {
+              "node_type": "item",
               "title": "AeroFTP",
               "description": "AeroFTP Open-source multi-protocol file transfer client supporting 22 protocols (FTP, SFTP, WebDAV, S3, Google Drive, Dropbox and more), with encrypted vaults, a built-in terminal and an AI assistant. Built w... ftp, sftp, webdav, s3, file transfer, cloud storage, encryption, tauri, rust",
               "children": [],
@@ -1120,11 +1287,11 @@
                 "id": 1119622081,
                 "language": "Rust",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T19:59:27Z",
+                "last_commit": "2026-11-29T08:47:27Z",
                 "open_issues": 18,
                 "owner": "axpdev-lab",
                 "repo": "aeroftp",
-                "stars": 292,
+                "stars": 295,
                 "topics": [
                   "cloud-storage",
                   "cross-platform",
@@ -1258,11 +1425,11 @@
                 "id": 968197216,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T01:16:33Z",
-                "open_issues": 757,
+                "last_commit": "2026-11-30T01:14:00Z",
+                "open_issues": 774,
                 "owner": "google-gemini",
                 "repo": "gemini-cli",
-                "stars": 109319,
+                "stars": 109385,
                 "topics": [
                   "ai",
                   "ai-agents",
@@ -1340,7 +1507,7 @@
                 "open_issues": 8,
                 "owner": "vostride",
                 "repo": "agent-qa",
-                "stars": 827,
+                "stars": 828,
                 "topics": [
                   "ai-agents",
                   "ai-testing",
@@ -1411,11 +1578,11 @@
                 "id": 1119622081,
                 "language": "Rust",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T19:59:27Z",
+                "last_commit": "2026-11-29T08:47:27Z",
                 "open_issues": 18,
                 "owner": "axpdev-lab",
                 "repo": "aeroftp",
-                "stars": 292,
+                "stars": 295,
                 "topics": [
                   "cloud-storage",
                   "cross-platform",
@@ -1457,7 +1624,7 @@
                 "open_issues": 8,
                 "owner": "vostride",
                 "repo": "agent-qa",
-                "stars": 827,
+                "stars": 828,
                 "topics": [
                   "ai-agents",
                   "ai-testing",
@@ -1482,6 +1649,41 @@
                 ]
               },
               "first_seen": "2026-08-28T04:55:40.576Z"
+            },
+            {
+              "node_type": "item",
+              "title": "EU & Nordic Open Data MCP",
+              "description": "EU & Nordic Open Data MCP Open-source MCP server giving AI agents read-only tools over official EU and Nordic open data: TED tenders, sanctions, VIES VAT, ECB FX and company registers. mcp server, model context protocol, open data, eu, ted, sanctions, vat, ecb, ai agents",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "10 official EU & Nordic open-data MCP servers & Apify Actors (TED Tenders, EU Sanctions, VIES VAT, ECB FX/Macro, ENISA EUVD, PRH Finnish Companies, Fingrid Grid, FMI Weather, Digitraffic Marine) with GDPR redaction.",
+                "homepage": null,
+                "id": 1435909769,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-11-29T18:14:47Z",
+                "open_issues": 0,
+                "owner": "itulo",
+                "repo": "eu-nordic-open-data-mcp",
+                "stars": 1,
+                "topics": [
+                  "apify",
+                  "ecb",
+                  "enisa",
+                  "european-union",
+                  "finland",
+                  "gemini-cli-extension",
+                  "mcp",
+                  "mcp-server",
+                  "model-context-protocol",
+                  "open-data",
+                  "sanctions-screening",
+                  "ted-tenders",
+                  "vies-vat"
+                ]
+              },
+              "first_seen": "2026-11-30T02:15:44.987Z"
             },
             {
               "node_type": "item",
@@ -1568,7 +1770,7 @@
                 "language": null,
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-15T19:08:07Z",
-                "open_issues": 12,
+                "open_issues": 14,
                 "owner": "aasavchauhan",
                 "repo": "awesome-design-tools",
                 "stars": 3,
@@ -1606,7 +1808,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T01:42:02.389Z",
+    "last_updated": "2026-11-30T02:15:44.987Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collaborative list of resources for developers",
@@ -1614,11 +1816,11 @@
       "id": 332861272,
       "language": "TypeScript",
       "license": "MIT",
-      "last_commit": "2026-11-28T23:19:23Z",
-      "open_issues": 29,
+      "last_commit": "2026-11-29T19:20:27Z",
+      "open_issues": 31,
       "owner": "marcelscruz",
       "repo": "dev-resources",
-      "stars": 1373,
+      "stars": 1374,
       "topics": [
         "assets",
         "awesome",
@@ -1637,7 +1839,7 @@
         "tools"
       ]
     },
-    "original_repository_sha": "a7e2d01ff3197ebbeb030c961fd8a80624c84d58",
+    "original_repository_sha": "1189ff44c21ba82f1af23d737a86e0855f77f70f",
     "enhanced_repository": "enhansome/enhansome-dev-resources",
     "enhanced_repository_description": null,
     "title": "Awesome dev resources with stars"
